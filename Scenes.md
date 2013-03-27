@@ -1,1 +1,3 @@
-To be updated
+# Folder info
+## Name: scenes
+## Color scheme: orange
