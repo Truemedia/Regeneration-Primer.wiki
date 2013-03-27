@@ -2,7 +2,6 @@
 [[install]]
 
 # Developing a game (Using proposed structure, nicknamed 10 code)
-[[structure]]
 * [[depencies]]
 * [[libs]]
 * [[components]]
