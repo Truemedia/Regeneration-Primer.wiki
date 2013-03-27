@@ -1,3 +1,3 @@
 # Folder info
 ## Name: systems
-## Color scheme: windows
+## Color scheme: pink
