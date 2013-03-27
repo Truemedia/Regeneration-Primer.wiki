@@ -1,6 +1,6 @@
 # Folder info
-Name: multimedia
-Color scheme: blue
+## Name: multimedia
+## Color scheme: blue
 
 # Structure
 multimedia -> contentpack
