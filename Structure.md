@@ -2,14 +2,14 @@
 [[install]]
 
 # Developing a game (Using proposed structure, nicknamed 10 code)
-* [[depencies]]
-* [[libs]]
-* [[components]]
-* [[scenes]]
-* [[modules]]
-* [[gameobjects]]
-* [[multimedia]]
-* [[stylesheets]]
-* [[systems]]
-* [[windows]]
+* [[dependencies]] - Contains all the JavaScript libraries needed for the game to function at all (included as git submodules, may use NPM in future)
+* [[libs]] - Folder containing any jQuery plugins you want to use in your game, and any general Javascript libraries you want to use for graphical FX of any kind)
+* [[components]] - Folder to store Crafty component files (Crafty extendable features not included with the core) either by third party developers, or build yourself
+* [[scenes]] - Contains the logic of game modes (logic to structure an entire game subset, e.g Story mode, multiplayer mode) as either a single file or a directory containing multiple levels (tiered game mode progression)  
+* [[modules]] Used to containing AMD modules, with HTML interfaces and API's that implements itself into one or more systems (Used as an interchangeable aspect of a system)
+* [[gameobjects]] Folder which stores objects as javascript files with methods and instances binded to both the DOM and Canvas 
+* [[multimedia]] Stores all the audio, images, and videos of game in subdirectories to this called "content packs", which are interchangeable and moddable
+* [[stylesheets]] All CSS is stored here in subdirectories to this named "themes"
+* [[systems]] Contains core game mechanics files which dictate the core logic of the game, the "framework" to build your game on
+* [[windows]] Folder holding XML and XSLT files (to produce HTML from data contained within XML) which match up to a system (also considering Mustache and KnockoutJS as an optional way of templating)
 
