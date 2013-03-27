@@ -19,4 +19,4 @@
 * [[game.js]] ([[game-compiled.js]] on compiled games) - Contains the core logic of launching the actual game (shabang code), different to the bootstrap in that it's loading procedure is based on the settings declared in the config.json file
 * [[index.html]] ([[index-compiled.html]] on compiled games) - Contains the one page application as containers (hooks only), and includes one JavaScript file (bootstrap.js), and one css file (style.css)
 * [[style.css]] ([[style-compiled.css]] on compiled games) - Main CSS file containing either all styling information of the entire application (as a compiled stylesheet) or links to all stylesheets contained in the stylesheets directory
-* [[config.json]] (only on none compiled games) - Contains all the setting regarding the entire environment the game is setup on. Click the link to find out more about what this entails and the available options. 
+* [[config.json]] or [[config.xml]] (only on none compiled games) - Contains all the setting regarding the entire environment the game is setup on. Click the link to find out more about what this entails and the available options. 
