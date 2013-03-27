@@ -1,1 +1,3 @@
-To be updated
+# Folder info
+## Name: modules
+## Color scheme: white
