@@ -2,6 +2,7 @@
 [[install]]
 
 # Developing a game (Using proposed structure, nicknamed 10 code)
+## Folders in root directory
 * [[dependencies]] - Contains all the JavaScript libraries needed for the game to function at all (included as git submodules, may use NPM in future)
 * [[libs]] - Folder containing any jQuery plugins you want to use in your game, and any general Javascript libraries you want to use for graphical FX of any kind)
 * [[components]] - Folder to store Crafty component files (Crafty extendable features not included with the core) either by third party developers, or build yourself
@@ -13,3 +14,9 @@
 * [[systems]] Contains core game mechanics files which dictate the core logic of the game, the "framework" to build your game on
 * [[windows]] Folder holding XML and XSLT files (to produce HTML from data contained within XML) which match up to a system (also considering Mustache and KnockoutJS as an optional way of templating)
 
+## Files in root directory
+* [[bootstrap.js]] (only on none compiled games) - Only JavaScript file contained in the initial HTML page. Uses RequireJS to configure, stage, arrange, and execute all JavaScript as AMD modules.
+* [[game.js]] ([[game-compiled.js]] on compiled games) - Contains the core logic of launching the actual game (shabang code), different to the bootstrap in that it's loading procedure is based on the settings declared in the config.json file
+* [[index.html]] ([[index-compiled.html]] on compiled games) - Contains the one page application as containers (hooks only), and includes one JavaScript file (bootstrap.js), and one css file (style.css)
+* [[style.css]] ([[style-compiled.css]] on compiled games) - Main CSS file containing either all styling information of the entire application (as a compiled stylesheet) or links to all stylesheets contained in the stylesheets directory
+* [[config.json]] (only on none compiled games) - Contains all the setting regarding the entire environment the game is setup on. Click the link to find out more about what this entails and the available options. 
