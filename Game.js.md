@@ -1,0 +1,1 @@
+This file is the game loop, which is the core class containing the calls which trigger the entire logic, events, and functions/objects specific to your game.
