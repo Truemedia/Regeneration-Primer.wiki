@@ -12,7 +12,7 @@
 * [[multimedia]] Stores all the audio, images, and videos of game in subdirectories to this called "content packs", which are interchangeable and moddable
 * [[stylesheets]] All CSS is stored here in subdirectories to this named "themes"
 * [[systems]] Contains core game mechanics files which dictate the core logic of the game, the "framework" to build your game on
-* [[windows]] Folder holding XML and XSLT files (to produce HTML from data contained within XML) which match up to a system (also considering Mustache and KnockoutJS as an optional way of templating)
+* [[windows]] Templating folder - WILL SOON BE MERGED WITH SYSTEMS
 
 ## Files in root directory
 * [[bootstrap.js]] (only on none compiled games) - Only JavaScript file contained in the initial HTML page. Uses RequireJS to configure, stage, arrange, and execute all JavaScript as AMD modules.
