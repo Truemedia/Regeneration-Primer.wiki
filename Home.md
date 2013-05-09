@@ -13,6 +13,7 @@ Here you can find all documented information about this software, useful for any
 * Database manager
 * Owner
 
+### Architecture
 [[structure]]
 
 ### Samples Games
