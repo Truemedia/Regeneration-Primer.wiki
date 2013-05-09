@@ -14,8 +14,8 @@ Here you can find all documented information about this software, useful for any
 * Owner
 
 ### Architecture
-[[structure]]
-[[gamemods]]
+* [[structure]]
+* [[gamemods]]
 
 ### Samples Games
 * [[DIY DIE]]
