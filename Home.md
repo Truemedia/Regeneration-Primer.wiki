@@ -2,6 +2,7 @@ Welcome to the Regeneration Primer wiki!
 
 Here you can find all documented information about this software, useful for anyone who uses it in anyway such as:
 
+### Documentation (Based on role)
 * General player
 * Administrator
 * Moderator
