@@ -11,3 +11,4 @@ The planned Audio management system to be built for this game engine will featur
 * Audio debug tools
 * Track listings, and widget to assign sounds to object events
 * [[Buzz]] audio API library
+* jQuery MIUI
