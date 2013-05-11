@@ -6,10 +6,13 @@
 * jQueryUI + jQuery (as gitsubmodule)
 * CraftyJS (as gitsubmodule)
 * KnockoutJS (as gitsubmodule)
+* Modernizr (as gitsubmodule)
 * RequireJS (as gitsubmodule)
+* RequireJS hogan - Mustache implementation (as gitsubmodule)
+
+I am considering using NPM for package management in future, but gitsubmodule is quicker and easier to use at this stage of development.
 
 ### Future dependencies planned to implement:
 * LESS (as gitsubmodule)
-* Mustache (as gitsubmodule)
 * three.js (as gitsubmodule)
 * clank.js (WIP, see my git repo of it for details)
