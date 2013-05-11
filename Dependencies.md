@@ -13,6 +13,8 @@
 I am considering using NPM for package management in future, but gitsubmodule is quicker and easier to use at this stage of development.
 
 ### Future dependencies planned to implement:
+* Buzz (as gitsubmodule)
+* clank.js (WIP, see my git repo of it for details)
 * LESS (as gitsubmodule)
 * three.js (as gitsubmodule)
-* clank.js (WIP, see my git repo of it for details)
+* Popcorn.js (as gitsubmodule)
