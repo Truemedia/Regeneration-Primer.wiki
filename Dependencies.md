@@ -3,8 +3,8 @@
 ## Color scheme: red
 
 ### Currently implemented dependencies:
-* jQueryUI + jQuery (as gitsubmodule)
 * CraftyJS (as gitsubmodule)
+* jQueryUI + jQuery (as gitsubmodule)
 * KnockoutJS (as gitsubmodule)
 * Modernizr (as gitsubmodule)
 * RequireJS (as gitsubmodule)
