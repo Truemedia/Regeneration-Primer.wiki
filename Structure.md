@@ -11,7 +11,8 @@
 * [[gameobjects]] Folder which stores objects as javascript files with methods and instances binded to both the DOM and Canvas 
 * [[multimedia]] Stores all the audio, images, and videos of game in subdirectories to this called "content packs", which are interchangeable and moddable
 * [[stylesheets]] All CSS is stored here in subdirectories to this named "themes"
-* [[systems]] Contains core game mechanics files which dictate the core logic of the game, the "framework" to build your game on
+* [[packages]] Components of the game which ultimately form the game itself
+* [[regeneration]] Contains core game mechanics files which dictate the core logic of the game, the "framework" to build your game on
 * [[windows]] Templating folder - WILL SOON BE MERGED WITH SYSTEMS
 
 ## Files in root directory
