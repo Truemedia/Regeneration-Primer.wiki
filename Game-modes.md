@@ -1,20 +1,18 @@
-### DIY DIE currently has 3 game modes planned for development
+## DIY DIE currently has 3 game modes planned for development
 
-* Endless survival
+### Endless survival
 Single player game mode with 7 assisting friendly bots survive together for as long as possible against an endless mob of increasingly hostile enemies and hold out for the longest time possible.
 
 Weapons and items can be purchased in this mode using points which are earned from killing enemies and assisting allies.
 
-* Story mode
+### Story mode
 Single player game mode following the story of all 8 characters through from the perspective of the main player Reece Neadham as the start of the outbreak of the alien specifies occurs in the UK.
 
 Mainly revolving around a DIY specialist store on the outskirts of town, goals and missions advance towards increasing your chances or survival and escaping to safe haven.
 
-* Survival game
-Regeneration mod idea
-
+## Survival game
 War of the strongest
-100-500 players in a city survival
+Multiplayer game mode with 100-500 players in a city survival
 
 Split into 2 areas, weak city (weakest half of players) strong city strongest half of players)
 
