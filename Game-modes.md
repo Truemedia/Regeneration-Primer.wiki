@@ -10,7 +10,7 @@ Single player game mode following the story of all 8 characters through from the
 
 Mainly revolving around a DIY specialist store on the outskirts of town, goals and missions advance towards increasing your chances or survival and escaping to safe haven.
 
-## Survival game
+### Survival game
 War of the strongest
 Multiplayer game mode with 100-500 players in a city survival
 
