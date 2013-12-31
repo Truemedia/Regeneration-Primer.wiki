@@ -1,5 +1,5 @@
 ### [[Reece Neadham]] 
-* occupation: Student
+* occupation: Student (training to become detective)
 * characterColourScheme: goldenrod
 
 ### [[Brian Lomber]]
