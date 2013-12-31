@@ -1,31 +1,31 @@
-* Reece Neadham 
-occupation: Student
-characterColourScheme: goldenrod
+### Reece Neadham 
+* occupation: Student
+* characterColourScheme: goldenrod
 
-* Brian Lomber
-occupation: Prison Guard
-characterColourScheme: dimgrey
+### Brian Lomber
+* occupation: Prison Guard
+* characterColourScheme: dimgrey
 
-* Angela Teelow
-occupation: Carer
-characterColourScheme: darkslateblue
+### Angela Teelow
+* occupation: Carer
+* characterColourScheme: darkslateblue
 
-* Damian Esterson
-occupation: Car mechanic
-characterColourScheme: firebrick
+### Damian Esterson
+* occupation: Car mechanic
+* characterColourScheme: firebrick
 
-* Martin Bargus
-occupation: Til Operative
-characterColourScheme: cyan
+### Martin Bargus
+* occupation: Til Operative
+* characterColourScheme: cyan
 
-* Nicholas Bargus
-occupation: Manager
-characterColourScheme: saddlebrown
+### Nicholas Bargus
+* occupation: Manager
+* characterColourScheme: saddlebrown
 
-* Lucy Bargus
-occupation: Assistant Manager
-characterColourScheme: salmon
+### Lucy Bargus
+* occupation: Assistant Manager
+* characterColourScheme: salmon
 
-* Claire Bellinger
-occupation: Aviation Pilot
-characterColourScheme: seagreen
+### Claire Bellinger
+* occupation: Aviation Pilot
+* characterColourScheme: seagreen
