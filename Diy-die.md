@@ -11,6 +11,3 @@ Set in a DIY specialist store called HomeModz, you only can only fight the threa
 * [[Game modes]]
 * [[Game mods]]
 * [[Credits]]
-
-## More info
-Information to be added before 0.05 release (Commit 50)
