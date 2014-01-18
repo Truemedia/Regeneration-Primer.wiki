@@ -10,20 +10,20 @@ Once that folder is created you will also want to create the following folders a
 
 #### Folders and files to create
 
-* config (folder)
-* config/default_options.json (file)
-* nls (folder)
-* nls/strings.js
-* nls/en (folder)
-* nls/en/strings.js (file)
-* views (folder)
-* views/partial.mustache (file)
-* data.json (file)
-* icon.png (image)
-* main.js (file)
-* package.json (file)
-* schema.json (file)
-* style.css (file)
+* [[config]] (folder)
+* [[config/default_options.json]] (file)
+* [[nls]] (folder)
+* [[nls/strings.js]]
+* [[nls/en]] (folder)
+* [[nls/en/strings.js]] (file)
+* [[views]] (folder)
+* [[views/partial.mustache]] (file)
+* [[data.json]] (file)
+* [[icon.png]] (image)
+* [[main.js]] (file)
+* [[package.json]] (file)
+* [[schema.json]] (file)
+* [[style.css]] (file)
 
 With these folders and files in your package it can already be assumed that your package is only available in the language English, has some default options for the inner workings of the package, exists as a partial, contains sample data and has schema to validate against as well as some custom styling and an icon and package information so that it can be accessed from the package list.
 
