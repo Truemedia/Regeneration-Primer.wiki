@@ -4,4 +4,5 @@ The configuration covers:
 * Paths to JavaScript files used in the game
 * Dependency management
 * Templating engine settings
+* Language settings
 * Execute package load methods (Autoloader)
