@@ -14,7 +14,7 @@
 * [[packages]] Contains regeneration packages which dictate what the game can actually do. Regeneration packages are based on RequireJS packages, with custom methods and loading syntax for conditionerJS.
 
 ## Files in root directory
-* [[bootstrap.js]] (only on none compiled games) - Only JavaScript file contained in the initial HTML page. Uses RequireJS to configure, stage, arrange, and execute all JavaScript as AMD modules.
+* [[start.js]] (only on none compiled games) - Only JavaScript file contained in the initial HTML page. Uses RequireJS to configure, stage, arrange, and execute all JavaScript as AMD modules.
 * [[game.js]] ([[game-compiled.js]] on compiled games) - Contains the core logic of launching the actual game (shabang code), different to the bootstrap in that it's loading procedure is based on the settings declared in the config.json file
 * [[index.html]] ([[index-compiled.html]] on compiled games) - Contains the one page application as containers (hooks only), and includes one JavaScript file (bootstrap.js), and one css file (style.css)
 * [[index.php]] - Main file called when primer is place on top of a PHP site (typically in a publically accessible folder) to make the client side scripting of the game easily mergable with a site supporting PHP.
