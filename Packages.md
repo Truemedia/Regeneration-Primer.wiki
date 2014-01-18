@@ -1,4 +1,6 @@
-Regeneration packages are the most important part of the application as they dictate what content is used in a game appplication. See here [[Creating packages]] for information on how to create packages.
+Regeneration packages are the most important part of the application as they dictate what content is used in a game appplication.
+
+##### See here [[Creating packages]] for information on how to create packages
 
 ### Currently implemented packages:
 * [[About]] - (packages/audio)
