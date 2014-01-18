@@ -11,7 +11,6 @@
 * [[gameobjects]] Folder which stores objects as javascript files with methods and instances binded to both the DOM and Canvas 
 * [[multimedia]] Stores all the audio, images, and videos of game in subdirectories to this called "content packs", which are interchangeable and moddable
 * [[stylesheets]] All CSS is stored here in subdirectories to this named "themes"
-* [[packages]] Components of the game which ultimately form the game itself
 * [[regeneration]] Contains core game mechanics files which dictate the core logic of the game, the "framework" to build your game on
 * [[packages]] Contains regeneration packages which dictate what the game can actually do. Regeneration packages are based on RequireJS packages, with custom methods and loading syntax for conditionerJS.
 
