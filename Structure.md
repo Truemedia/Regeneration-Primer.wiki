@@ -1,7 +1,8 @@
 # Managing a game
 [[install]]
 
-# Developing a game (Using proposed structure, nicknamed 10 code)
+Regeneration Primer uses a directory structure nicknamed 10 code which means the contents of the game are contained as 10 different structures each belonging to their relative subfolder contained in the root directory. Listed below are the 10 directories and the files contained in the root directory with links to information regarding each file and folder regarding documentation on what they do and how they work.
+
 ## Folders in root directory
 * [[dependencies]] - Contains all the JavaScript libraries needed for the game to function at all (included as git submodules, may use NPM in future)
 * [[libs]] - Folder containing any jQuery plugins you want to use in your game, and any general Javascript libraries you want to use for graphical FX of any kind)
