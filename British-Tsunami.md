@@ -15,8 +15,12 @@ Power level guide:
 * 200 to 100: Invincible
 * 100 to 1: Pure invincible
 
+1. Biological upgrade (Immunity to bullets from certain strength on wrist)
+1. Biological upgrade (Immunity to stabbing from certain sharpness on wrist)
 1. Holding demons delicacy (Ability to transform into and manipulate water)
 1. Holding demons delicacy (Ability to transform into and manipulate electric)
+1. Dependency operation (Remove the need to eat)
+1. Dependency operation (Remove the need to drink)
 1. Holding experimental drug (Instant steroids X2 strength)
 1. Holding experimental drug (Blood doping X2 speed)
 1. Inside a tank
