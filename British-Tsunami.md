@@ -19,6 +19,7 @@ Power level guide:
 1. Biological upgrade (Immunity to stabbing from certain sharpness on wrist)
 1. Holding demons delicacy (Ability to transform into and manipulate water)
 1. Holding demons delicacy (Ability to transform into and manipulate electric)
+1. Dependency operation (Remove the need to breathe)
 1. Dependency operation (Remove the need to eat)
 1. Dependency operation (Remove the need to drink)
 1. Holding experimental drug (Instant steroids X2 strength)
