@@ -19,3 +19,4 @@ Here you can find all documented information about this software, useful for any
 
 ### Samples Games
 * [[DIY DIE]]
+* [[1 VS 1000]]
