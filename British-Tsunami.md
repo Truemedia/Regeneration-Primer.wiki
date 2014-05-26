@@ -3,6 +3,10 @@
 Location: England
 Scenario: Island extinction flood
 
+1. Storage container with baseball bat, cricket bat, javelin, 3 footballs and 1 rugby ball
+1. Storage container with broken freezer full of snacks, drinks, and canned food aswell as baseball bat with nail through top
+1. Storage container with broken fridge full of snacks, drinks, and canned food aswell as crowbar
+1. Storage container with knuckle dusters and butchers knife
 1. Storage container with crossbow
 1. Storage container with machete and bag full of survival gear
 1. Apartment containing bow and Stanley knife
@@ -89,6 +93,7 @@ Scenario: Island extinction flood
 1. Street corner on collapsed cardboard box with sleeping bag and tape
 1. Middle of path including gym bag and 2 bottles of water
 1. Middle of road with torch (including batteries)
+1. Beach with kids bucket and spade
 1. Portaloo with empty water bottle and 5p
 1. Portaloo with toilet roll
 1. Park with £1
