@@ -117,7 +117,7 @@ Power level guide:
 1. Bus stop with gym bag full of clothes and a drink and snack
 1. In warehouse kitchen (empty except cutlery)
 1. On warehouse pallet with £10, rucksack containing 5 canned foods
-1. Inside warehouse packing bay with box containing 2 canned foods and 15p
+1. Inside warehouse packing bay with box containing 2 canned foods and 15p <-- Up to here on point balancing
 1. Inside warehouse office with laser pointer
 1. Inside warehouse toilets with broom and bucket
 1. Inside warehouse with pencil, biro, clipboard and 90p
