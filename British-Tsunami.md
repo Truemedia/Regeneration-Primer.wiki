@@ -15,6 +15,30 @@ Power level guide:
 * 200 to 100: Invincible
 * 100 to 1: Pure invincible
 
+1. On floor 20 of skyscraper with 2 grenades, a pistol, and cupboards full of snacks, drinks, and canned food
+1. On floor 19 of skyscraper with shotgun containing 5 bullets and uzi
+1. On floor 18 of skyscraper with shotgun containing 5 bullets and pistol
+1. On floor 17 of skyscraper with shotgun containing 3 bullets and £1000
+1. On floor 16 of skyscraper with dual wielding pistols, £500, survival gear, and cricket bat
+1. On floor 15 of skyscraper with dual wielding uzis, 1000 cigarettes, and 100 cans of beer
+1. On floor 14 of skyscraper with uzi, pistol, and survival gear
+1. On floor 13 of skyscraper with fully loaded uzi, pistol, and meat cleaver
+1. On floor 12 of skyscraper with fully loaded uzi and pistol
+1. On floor 11 of skyscraper with fully loaded uzi
+1. On floor 10 of skyscraper with pistol containing 10 bullets and uzi with 10 bullets
+1. On floor 9 of skyscraper with uzi containing 10 bullets
+1. On floor 8 of skyscraper with dual wielding pistols and machete
+1. On floor 7 of skyscraper with full rounds dual wielding pistols
+1. On floor 6 of skyscraper with pistol containing full round, extra clip and fire axe
+1. On floor 5 of skyscraper with pistol containing full round and baseball bat
+1. On floor 4 of skyscraper with pistol containing 5 bullets
+1. On floor 3 of skyscraper with pistol containing 4 blanks and 2 bullets, and samurai sword
+1. On floor 2 of skyscraper with pistol containing 2 blanks and 2 bullets
+1. On floor 1 of skyscraper with pistol containing 1 blank 1 and 1 bullet
+1. Outside skyscraper with bulletproof vest and crowbar
+1. In closed fast food restaurant with butchers knife
+1. In back alley with crossbow and throwing knifes
+1. In back alley with crossbow and samurai sword
 1. Storage container with BB gun, samurai sword, cricket bat, £100, and 50 cans of beer
 1. Storage container with crowbar, boxed crates of drinks, snacks, canned food, map of town, £50, and 1 bear trap
 1. Storage container with throwing knifes, and samurai sword
@@ -135,6 +159,7 @@ Power level guide:
 1. Burnt out car with biro
 1. Burnt out car with pencil
 1. Burnt out car with blue tack
+1. In green rollaway bin with 1p
 1. Garbage unit with empty disposable cup
 1. Garbage unit with sleeping bag
 1. Garbage unit with rotten banana
