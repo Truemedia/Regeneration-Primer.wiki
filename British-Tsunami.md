@@ -15,6 +15,17 @@ Power level guide:
 * 200 to 100: Invincible
 * 100 to 1: Pure invincible
 
+1. In smoking area of pub
+1. In toilet area of pub
+1. In bar area of pub
+1. On bridge
+1. On bridge
+1. On bridge
+1. On bridge
+1. In canal boat (crashed on land)
+1. In canal boat
+1. In canal boat
+1. In canal boat
 1. On floor 20 of skyscraper with 2 grenades, a pistol, and cupboards full of snacks, drinks, and canned food
 1. On floor 19 of skyscraper with shotgun containing 5 bullets and uzi
 1. On floor 18 of skyscraper with shotgun containing 5 bullets and pistol
