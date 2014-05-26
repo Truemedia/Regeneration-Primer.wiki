@@ -117,37 +117,37 @@ Power level guide:
 1. Bus stop with gym bag full of clothes and a drink and snack
 1. In warehouse kitchen (empty except cutlery)
 1. On warehouse pallet with £10, rucksack containing 5 canned foods
-1. Inside warehouse packing bay with box full of food and drink
+1. Inside warehouse packing bay with box containing 2 canned foods and 15p
 1. Inside warehouse office with laser pointer
 1. Inside warehouse toilets with broom and bucket
-1. Inside warehouse with pencil, pen, and clipboard
+1. Inside warehouse with pencil, biro, clipboard and 90p
 1. Warehouse outside main doors (locked) with keys
 1. Warehouse wall ledge with slingshot
 1. Warehouse car park (empty) with walking stick
 1. Warehouse pallette area with stones
-1. Wilderness in inflated rubber dingy (on land) with carrier bag with 4 drinks and 4 snacks
+1. Wilderness in inflated rubber dingy (on land) with carrier bag, energy drink, and a stick
 1. In outdoor toilet with deodorant and soap
-1. Locked in car boot with key to open it
-1. In dead car with smashed windows with £5
-1. In tent with water drink, cherry drink and energy drink
+1. Locked in dead car boot with key to open it
+1. In dead car with smashed windows with £1
+1. In tent with cherry drink and 20p
 1. In tent with a bag of fruit
 1. Wilderness with carrier bag full of paper and an apple and orange
 1. Wilderness with packed up tent
 1. Wilderness with pile of sticks in carrier bag and water bottle
-1. Deep puddle with wellies and pebbles
-1. In garbage dump with coat, hat, UV vest and gloves
+1. Deep puddle with rubber wellies and pebbles
+1. In garbage dump with coat, hat, UV vest and rubber gloves
 1. In garbage dump with lighter
-1. In garbage dump with £1 and a rucksack
+1. In garbage dump with 25p and a rucksack
 1. In garbage dump with roll of black bin bags
 1. Next to abandoned oven with matches
-1. On abandoned fridge holding bag of crisps, cherry drink, and 50p
+1. On abandoned fridge holding bag of crisps, and cherry drink
 1. Street corner on collapsed cardboard box with sleeping bag and tape
-1. Middle of path including gym bag and 2 bottles of water
+1. Middle of path including gym bag and a bottle of water
 1. Middle of road with torch (including batteries)
 1. Beach with kids bucket and spade
-1. Portaloo with empty water bottle and 5p
+1. Portaloo with empty water bottle
 1. Portaloo with toilet roll
-1. Park with £1
+1. Park with £1.65
 1. Park with pack of 10 cigarettes
 1. Park with 4 cans of beer
 1. Next to outdoor bin with energy drink
