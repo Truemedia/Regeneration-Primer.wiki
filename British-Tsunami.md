@@ -15,17 +15,25 @@ Power level guide:
 * 200 to 100: Invincible
 * 100 to 1: Pure invincible
 
-1. In smoking area of pub
-1. In toilet area of pub
-1. In bar area of pub
-1. On bridge
-1. On bridge
-1. On bridge
-1. On bridge
+1. Holding demons delicacy (Ability to transform into and manipulate water)
+1. Holding demons delicacy (Ability to transform into and manipulate electric)
+1. Holding experimental drug (Instant steroids X2 strength)
+1. Holding experimental drug (Blood doping X2 speed)
+1. Inside a tank
+1. Inside barrack with bullet proof vest, shotgun, uzi, pistol, and sniper rifle
+1. In bank with 10 remote detonation bombs
+1. In smoking area of pub with 5 molotovs
+1. In toilet area of pub with double uzis
+1. In bar area of pub with double barrel shotgun and ammo box
+1. On bridge with fully loaded shotgun and pistol
+1. On bridge with fully loaded shotgun and laser pointer
+1. On bridge with fully loaded shotgun and flashlight 
+1. On bridge with fully loaded shotgun
 1. In canal boat (crashed on land)
-1. In canal boat
-1. In canal boat
-1. In canal boat
+1. In canal boat with crossbow
+1. In canal boat with throwing knifes
+1. In canal boat with fireworks
+1. In rubber dingy with pistol and ammo box
 1. On floor 20 of skyscraper with 2 grenades, a pistol, and cupboards full of snacks, drinks, and canned food
 1. On floor 19 of skyscraper with shotgun containing 5 bullets and uzi
 1. On floor 18 of skyscraper with shotgun containing 5 bullets and pistol
