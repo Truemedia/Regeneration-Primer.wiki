@@ -3,6 +3,18 @@
 Location: England
 Scenario: Island extinction flood
 
+Power level guide:
+1000 to 900: Near enough harmless with everyday use items
+900 to 800: Moderately dangerous with mainly melee weapons and stocked up on supplies
+800 to 700: Moderately armed with fire arms and melee weapons
+700 to 600: Military grade strongholds and weapons
+600 to 500: Soldiers with inhuman abilities
+500 to 400: Walking one man armies
+400 to 300: Super strength overpowered humans
+300 to 200: God like powers
+200 to 100: Invincible
+100 to 1: Pure invincible
+
 1. Storage container with BB gun, samurai sword, cricket bat, £100, and 50 cans of beer
 1. Storage container with crowbar, boxed crates of drinks, snacks, canned food, map of town, £50, and 1 bear trap
 1. Storage container with throwing knifes, and samurai sword
