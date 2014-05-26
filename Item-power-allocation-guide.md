@@ -92,3 +92,27 @@ Listed below are the amount of power points required to spawn with one of the it
 * Tape (180 points)
 * Packed up tent (240 points)
 * Dead car with lockable boot (265 points)
+* Tank (100,000,000 points)
+* Experimental drug
+** Blood doping
+*** X2 Speed (1,000,000)
+*** X3 Speed (3,000,000)
+*** X5 Speed (10,000,000)
+*** X10 Speed (50,000,000)
+** Instant steroids
+*** X2 Strength (500,000)
+*** X3 Strength (1,500,000)
+*** X5 Strength (5,000,000)
+*** X10 Strength (25,000,000)
+** Dependency operation 
+*** Remove the need to drink (100,000,000)
+*** Remove the need to eat (200,000,000)
+*** Remove the need to breathe (500,000,000)
+** Demons delicacy
+*** Ability to transform into and manipulate electric (1,000,000,000)
+*** Ability to transform into and manipulate water (2,000,000,000)
+** Biological upgrade
+*** Immunity and Strength 
+**** X20 Stops weak blades and blunt objects **Body part** (5,000,000,000) Full body (50,000,000,000)
+**** X30 Stops bullets and weak projectiles **Body part** (10,000,000,000) Full body (100,000,000,000)
+**** X50 Stops anything weapon related **Body part** (50,000,000,0000) Full body (500,000,000,000)
