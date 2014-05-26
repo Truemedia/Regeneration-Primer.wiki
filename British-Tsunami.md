@@ -1,8 +1,12 @@
-1 vs 1000 storyboard (1000 to 900)
+1 vs 1000 storyboard (1000 to 1 Spawn points and items)
 
 Location: England
 Scenario: Island extinction flood
 
+1. Storage container with BB gun, samurai sword, cricket bat, £100, and 50 cans of beer
+1. Storage container with crowbar, boxed crates of drinks, snacks, canned food, map of town, £50, and 1 bear trap
+1. Storage container with throwing knifes, and samurai sword
+1. Storage container with bear traps, barbed wire, and snacks with drinks
 1. Storage container with baseball bat, cricket bat, javelin, 3 footballs and 1 rugby ball
 1. Storage container with broken freezer full of snacks, drinks, and canned food aswell as baseball bat with nail through top
 1. Storage container with broken fridge full of snacks, drinks, and canned food aswell as crowbar
