@@ -6,7 +6,7 @@ Here you can find all documented information about this software, useful for any
 * General player
 * Administrator
 * Moderator
-* Front end web developer
+* [[Front end web developer]]
 * [[Back end web developer]]
 * Graphic designer
 * [[Audio Engineer]]
