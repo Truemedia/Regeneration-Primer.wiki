@@ -8,8 +8,8 @@ Power level guide:
 * 900 to 800: Moderately dangerous with mainly melee weapons and stocked up on supplies
 * 800 to 700: Moderately armed with fire arms and melee weapons
 * 700 to 600: Military grade strongholds and weapons
-* 600 to 500: Soldiers with inhuman abilities
-* 500 to 400: Walking one man armies
+* 600 to 500: Super soldiers
+* 500 to 400: One man armies
 * 400 to 300: Super strength overpowered humans
 * 300 to 200: God like powers
 * 200 to 100: Invincible
@@ -22,10 +22,17 @@ Power level guide:
 1. Dependency operation (Remove the need to breathe)
 1. Dependency operation (Remove the need to eat)
 1. Dependency operation (Remove the need to drink)
+1. Inside army base
 1. Holding experimental drug (Instant steroids X2 strength)
 1. Holding experimental drug (Blood doping X2 speed)
 1. Inside a tank
+1. Zombie emerging from grave
+1. Bomb shelter fully stocked
+1. Double decker mobile battle fortress
+1. Brief case machine gun with umbrella rocket launcher
+1. Knight at a museum
 1. Inside barrack with bullet proof vest, shotgun, uzi, pistol, and sniper rifle
+1. Patient on operating table in abandoned theater
 1. In bank with 10 remote detonation bombs
 1. In smoking area of pub with 5 molotovs
 1. In toilet area of pub with double uzis
@@ -39,6 +46,7 @@ Power level guide:
 1. In canal boat with throwing knifes
 1. In canal boat with fireworks
 1. In rubber dingy with pistol and ammo box
+1. Sniper on window cleaning ledge
 1. On floor 20 of skyscraper with 2 grenades, a pistol, and cupboards full of snacks, drinks, and canned food
 1. On floor 19 of skyscraper with shotgun containing 5 bullets and uzi
 1. On floor 18 of skyscraper with shotgun containing 5 bullets and pistol
@@ -60,7 +68,14 @@ Power level guide:
 1. On floor 2 of skyscraper with pistol containing 2 blanks and 2 bullets
 1. On floor 1 of skyscraper with pistol containing 1 blank 1 and 1 bullet
 1. Outside skyscraper with bulletproof vest and crowbar
+1. CDC suit in drug lab
+1. Scuba gear in pond
+1. Dynamite vest in sewer
+1. Lorry with supplies
+1. Stereotypical university dorm
+1. Ice cream van man
 1. In closed fast food restaurant with butchers knife
+1. Office worker after hours
 1. In back alley with crossbow and throwing knifes
 1. In back alley with crossbow and samurai sword
 1. Storage container with BB gun, samurai sword, cricket bat, £100, and 50 cans of beer
@@ -78,8 +93,10 @@ Power level guide:
 1. Apartment containing barbed wire
 1. Apartment with butcher knife
 1. Drivable crappy car with gasoline cans in boot
+1. Ski mask with machete
 1. Outside house with 2 samurai swords
 1. Outside house with samurai sword
+1. On cliff with climbing gear
 1. Drivable crappy car with small amount of petrol
 1. BMX with golf club
 1. House with full cupboards, cricket bat and black bin bags
