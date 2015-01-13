@@ -1,9 +1,9 @@
-Items are allocated based on amount of power points allocated for player to start with.
+Items are allocated based on amount of universal points allocated for player to start with.
 
 This is 1001 - their base number * 5 (Or think of the base numbers in reverse order)
 E.G player 1000 would have 5 power points
 
-Listed below are the amount of power points required to spawn with one of the items
+Listed below are the amount of universal points required to spawn with one of the items
 * Defenseless spawn area (0 points)
 * 1p coin (1 point)
 * Rotten banana (2 points)
